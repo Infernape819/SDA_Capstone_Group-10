@@ -47,7 +47,6 @@ $$\text{BIDF}_{t,w} = \ln\left(\frac{|D_t|}{1 + \text{df}_t[w]}\right)$$
 
 ### 1. SciSciNet 原始数据
 
-路径：`D:\CapstoneData\SciSciNet\ss\ss\`
 
 #### `paper_id_ss.csv`
 
@@ -88,7 +87,6 @@ $$\text{BIDF}_{t,w} = \ln\left(\frac{|D_t|}{1 + \text{df}_t[w]}\right)$$
 
 #### `sciscinet_paperfields_L0L1.csv`（约 695 MB）
 
-论文的 L0/L1 学科分类（每篇论文可能对应多条记录）。
 
 
 | 字段             | 类型     | 说明                                      |
